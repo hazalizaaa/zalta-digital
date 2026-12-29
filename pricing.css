@@ -1,17 +1,17 @@
-#fiyat{scroll-margin-top:70px;--accent:#efc48c}
+#fiyat{scroll-margin-top:70px;--accent:#a7b3ff}
 #fiyat button{cursor:pointer}
 #categories{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0}
 #categories button,#clear{background:none;border:0;color:#ddd;padding:12px;font:inherit}
 #categories button[aria-pressed=true]{background:var(--accent);color:#191613;border-radius:8px}
 #plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:12px}
-#plans button{position:relative;display:flex;flex-direction:column;text-align:left;gap:12px;padding:34px 17px 18px;color:#fff;background:linear-gradient(150deg,#22242c,#14161b);border:1px solid #ffffff25;border-radius:15px;font:inherit}
+#plans button{position:relative;display:flex;flex-direction:column;text-align:left;gap:12px;padding:34px 17px 18px;color:#fff;background:linear-gradient(150deg,#202337,#191c2d);border:1px solid #ffffff25;border-radius:15px;font:inherit}
 #plans button:hover,#plans button[aria-pressed=true]{border-color:var(--accent);background:#302821}
 #plans i{position:absolute;top:0;left:0;background:var(--accent);color:#201910;border-radius:14px 0 10px;padding:4px 12px;font: bold 12px Arial}
 #plans b{font-size:18px}
-#plans strong,#total{font:28px Georgia;color:var(--accent)}
+#plans strong,#total{font:bold 25px Arial;color:var(--accent)}
 #plans span,#terms,#scope,#gift p,#detail{font:14px/1.6 Arial;color:#d2d2d6;white-space:pre-line}
 #plans small{margin-top:auto;color:var(--accent);font-weight:bold}
-#gift{margin:22px 0;padding:20px 24px;background:linear-gradient(110deg,#30261f,#19191e);border-left:3px solid var(--accent);color:var(--accent)}
+#gift{margin:22px 0;padding:20px 24px;background:linear-gradient(110deg,#222952,#191c30);border-left:3px solid var(--accent);color:var(--accent)}
 #gift p{margin:6px 0}
 #fiyat .panel{min-width:0;align-self:start}
 #extras label{display:flex;gap:9px;align-items:center;padding:13px 0;border-bottom:1px solid #ffffff18;font-size:14px;cursor:pointer}
@@ -31,4 +31,4 @@
 
 #extras label{flex-wrap:wrap}
 }
-#extras select{background:#25262d;color:#fff;border:1px solid #666;border-radius:5px}#plans button:disabled{opacity:.6;cursor:default}#fiyat .wrap>.eyebrow{text-align:center}
+#extras select{background:#25293d;color:#fff;border:1px solid #666;border-radius:5px}#plans button:disabled{opacity:.6;cursor:default}#fiyat .wrap>.eyebrow{text-align:center}
