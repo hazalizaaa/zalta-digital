@@ -104,3 +104,14 @@ aside{animation:float 6s ease-in-out infinite alternate}
  #yaklasim>div+div{padding:20px}
  .contact-actions .btn{width:min(100%,310px);font-size:14px}
 }
+
+/* Proje ve hizmetlere özgü küçük renk vurguları */
+.work:nth-child(1) small,.service:nth-child(1),ol li:nth-child(1)::marker{--tone:#78dfd4}
+.work:nth-child(2) small,.service:nth-child(2),ol li:nth-child(2)::marker{--tone:#ff9c93}
+.work:nth-child(3) small,.service:nth-child(3),ol li:nth-child(3)::marker{--tone:#bfdb99}
+.service:nth-child(4),ol li:nth-child(4)::marker{--tone:#efc793}
+.work small,.service .symbol,ol li::marker{color:var(--tone)}
+.service .symbol{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;background:color-mix(in srgb,var(--tone) 10%,transparent)}
+#yaklasim .eyebrow{color:#73e2d1}
+#hakkimizda .eyebrow{color:#ffab96}
+#fiyat #gift{background:linear-gradient(115deg,#163137,#1a2034);border-left-color:#78dfd4;color:#9ceadd}
