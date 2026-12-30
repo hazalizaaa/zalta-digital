@@ -84,3 +84,23 @@ p{font-size:14px}.jump{font-size:12px;margin-left:9px}
 aside{animation:float 6s ease-in-out infinite alternate}
 @keyframes float{from{transform:translateY(4px)}to{transform:translateY(-5px)}}
 }
+
+#yaklasim{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:center}
+#yaklasim p{margin:0}
+#yaklasim blockquote{margin:0 0 16px;color:#b7c3ff;font:bold clamp(22px,2vw,32px)/1.22 Arial;letter-spacing:-.03em}
+#yaklasim>div+div{padding:28px;border-left:2px solid #8982ff;background:linear-gradient(105deg,#24264a,transparent)}
+#sss h2,#sss summary{color:#f3d9b3}
+#sss details{border-color:#dfbd853d}
+#sss summary::marker,#sss a{color:#dfb780}
+#sss details[open] summary,#sss summary:hover{color:#fff0db}
+#sss p{color:#dfd6cb}
+.contact-actions .btn{gap:9px;align-items:center;justify-content:center;min-height:48px}
+.contact-actions svg{width:21px;height:21px;stroke:currentColor;stroke-width:1.9;stroke-linejoin:round;fill:none}
+.contact-actions .whatsapp{background:#25d366;color:#072e1d}
+.contact-actions .instagram{background:linear-gradient(115deg,#fcb045,#da304c 20%,#be146d 49%,#833ab4 80%,#535bcc);text-shadow:0 1px 3px #621146}
+.contact-actions .btn:hover{filter:brightness(1.08)}
+@media(max-width:760px){
+ #yaklasim{grid-template-columns:1fr;gap:22px}
+ #yaklasim>div+div{padding:20px}
+ .contact-actions .btn{width:min(100%,310px);font-size:14px}
+}
