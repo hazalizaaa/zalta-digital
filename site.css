@@ -13,9 +13,9 @@ nav a:hover,.jump:hover,details a,small,.symbol,em,.eyebrow{color:var(--accent)}
 .btn:hover{background:#3947c7}
 .toggle{display:none}
 .hero{min-height:465px}
-aside{width:48%;background:radial-gradient(#344aff40,transparent 70%);mask-image:linear-gradient(90deg,transparent,black 14%,black 86%,transparent)}
+.hero aside{width:48%;background:radial-gradient(#344aff40,transparent 70%);mask-image:linear-gradient(90deg,transparent,black 14%,black 86%,transparent)}
 img{display:block;width:100%;height:auto}
-aside img{transition:transform .35s;transform:perspective(900px) rotateY(var(--y,0deg)) rotateX(var(--x,0deg))}
+.hero aside img{transition:transform .35s;transform:perspective(900px) rotateY(var(--y,0deg)) rotateX(var(--x,0deg))}
 .eyebrow{font:bold 11px Arial;letter-spacing:2.5px;text-transform:uppercase}
 h1{font-size:clamp(40px,5.74vw,90px);letter-spacing:-.064em;line-height:.99;margin:24px 0}
 em{font-style:normal}
@@ -65,8 +65,8 @@ nav.open{display:flex;flex-direction:column}
 .btn{padding:12px;font-size:12px}
 .hero{display:block;padding:34px 0 12px}
 h1{font-size:12vw;letter-spacing:-.064em}
-aside{width:100%;margin-top:15px}
-aside img{height:clamp(230px,66vw,360px)}
+.hero aside{width:100%;margin-top:15px}
+.hero aside img{height:clamp(230px,66vw,360px)}
 p{font-size:14px}.jump{font-size:12px;margin-left:9px}
 .formgrid{grid-template-columns:1fr}
 .projects{gap:14px 10px;margin-bottom:36px}
@@ -79,9 +79,9 @@ p{font-size:14px}.jump{font-size:12px;margin-left:9px}
 .services,ol{grid-template-columns:1fr}
 }
 @media(max-width:365px){.row span{display:none}.jump{display:inline-block;margin:12px 4px}.brand{font-size:17px}header .btn{padding:9px}.invite span{display:none}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}img,aside img,.work img{transition:none;transform:none!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}img,.hero aside img,.work img{transition:none;transform:none!important}}
 @media(prefers-reduced-motion:no-preference){
-aside{animation:float 6s ease-in-out infinite alternate}
+.hero aside{animation:float 6s ease-in-out infinite alternate}
 @keyframes float{from{transform:translateY(4px)}to{transform:translateY(-5px)}}
 }
 
