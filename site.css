@@ -478,6 +478,6 @@ header,details,article{border-color:#ffffff42}
 }
 .hero .code button {
   border-radius:inherit;
-  background:url(assets/walnut.webp?v=3) center/100% 100% no-repeat;
+  background:url(assets/walnut.webp?v=4) center/100% 100% no-repeat;
 }
 .hero .code button:focus-visible {outline:2px solid #efba74;outline-offset:-5px}
