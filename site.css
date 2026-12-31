@@ -107,7 +107,7 @@ button,select,input{cursor:pointer;font:inherit;color:inherit;accent-color:var(-
 
 button{background:none;border:0;padding:0}
 
-#categories{display:flex;gap:30px;margin-top:40px}
+#categories{display:flex;gap:38px;margin-top:40px}
 
 #categories button{padding:12px 0;border-bottom:3px solid transparent}
 
@@ -201,7 +201,7 @@ footer{font-size:13px}
 header .link{margin-left:auto;margin-right:20px}
 header{flex-wrap:wrap}
 nav.open{order:5;display:flex;width:100%;gap:16px;flex-wrap:wrap;padding-top:24px}
-#categories{gap:12px;font-size:13px;margin-top:20px}
+#categories{gap:clamp(18px,6vw,32px);font-size:13px;margin-top:20px}
 #plans button{padding:32px 8px 16px}
 #plans strong{font-size:23px}
 #plans b{font-size:15px}
@@ -216,7 +216,7 @@ nav.open{order:5;display:flex;width:100%;gap:16px;flex-wrap:wrap;padding-top:24p
 }
 
 @media(max-width:360px){#plans{grid-template-columns:1fr}
-#categories{gap:6px;font-size:12px}
+#categories{gap:clamp(12px,calc(25vw - 67px),20px);font-size:12px}
 }
 
 
